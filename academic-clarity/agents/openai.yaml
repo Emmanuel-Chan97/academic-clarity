@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Clarity"
+  short_description: "Revise English and Chinese academic prose for clarity"
+  default_prompt: "Use $academic-clarity to revise this passage for clarity while preserving its claims and evidence."
